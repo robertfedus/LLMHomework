@@ -36,7 +36,7 @@ ENABLE_IMAGE = os.getenv("SMART_LIBRARIAN_IMAGE", "0") == "1"
 
 # (Romanian brief #5 – polite filter) Simple/offline naughty-word filter
 BAD_WORDS = {
-    "idiot", "stupid", "retard", "fuck", "shit", "asshole", "dumb", "bitch"
+    "idiot", "stupid"
 }
 BAD_WORD_RESPONSE = (
     "Îmi pare rău, nu pot procesa mesaje cu limbaj nepotrivit. "
